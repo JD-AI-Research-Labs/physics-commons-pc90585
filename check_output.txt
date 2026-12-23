@@ -1,0 +1,4 @@
+number transitions and reversibility 1323
+individual loss-amplifier paths 3780
+endpoint-branch transmissivity 25/37
+strict failure at 471/500 ratio < 9997/10000
